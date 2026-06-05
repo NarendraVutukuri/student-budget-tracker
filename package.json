@@ -1,0 +1,19 @@
+{
+  "name": "student-budget-tracker",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Student Budget and Money Tracking System",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
